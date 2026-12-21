@@ -1,4 +1,9 @@
 /.git
-/.env
+/.env*
+/database/*.sqlite
+/temp-credentials.txt
+/storage/app/private
+/storage/app/public
+/storage/logs
 /node_modules
 /vendor
